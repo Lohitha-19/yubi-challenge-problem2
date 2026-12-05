@@ -1,0 +1,16 @@
+# Environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated runtime artifacts (recreated by `make run`)
+outputs/*
+!outputs/.gitkeep
