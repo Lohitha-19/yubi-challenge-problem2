@@ -9,7 +9,7 @@ This repository is an inference and uncertainty calibration engine for pricing n
 - **Python**: `3.12` (verified locally on Python `3.12.10`; Docker image pinned to `python:3.12.16-slim-bookworm`)
 - **Docker**: Optional (recommended for reproducible Linux container execution)
 - **Measured CPU Runtime** (`seed=42`, full dataset `4000/1500/1500/1000`):
-  - Full pipeline: **5.46s** on Windows host (`5.15s` inside Docker container)
+  - Full pipeline: about **5-9s** on Windows host (and about `5s` in Docker).
   - Test suite (`20` tests): **21.26s** on Windows host (`17.37s` inside Docker container)
 
 ## Architecture Flow
