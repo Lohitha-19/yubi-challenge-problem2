@@ -2,7 +2,7 @@ Submission Header: Problem 2 – Illiquid Asset Valuation & Uncertainty Calibrat
 Candidate Name: Kanneganti Lohitha
 Institution & Roll Identifier: Vellore Institute Of Technology, Andhra Pradesh | 23BCE7297 
 GitHub Repository Link: https://github.com/Lohitha-19/yubi-challenge-problem2
-Target Commit Hash: <<FILL AFTER FINAL COMMIT>>
+Target Commit Hash: e499f825b6901a4817607a51213ba70e66133a84
 
 ## 1. Problem Definition
 Illiquid bonds trade infrequently, leaving desks without live prices, with sparse dealer quotes or stale comparables. This engine takes observable bond attributes, curve benchmarks, and liquidity signals and outputs a positive point price with a calibrated 90% prediction interval ($1 - \alpha$).
