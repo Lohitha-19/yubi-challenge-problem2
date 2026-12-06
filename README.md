@@ -102,7 +102,6 @@ Explicit Docker commands across shells:
 yubi-challenge-problem2/
 ├── README.md
 ├── SUBMISSION.md
-├── AI_NOTES.md
 ├── Dockerfile
 ├── Makefile
 ├── pyproject.toml
